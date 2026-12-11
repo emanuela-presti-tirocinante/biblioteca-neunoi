@@ -24,14 +24,15 @@
 - Account GitHub: resta quello dello stage (24/11).
 
 ## Da fare
-Prima la sicurezza, in ordine:
+Prima i branch e la sicurezza, in ordine:
 1. Controlli sul server, senza codice (elenco in CLAUDE.local.md).
 2. Annotare il branch collegato in cPanel e la versione di MySQL/MariaDB.
-3. Quattro branch di sicurezza nel codice (elenco in CLAUDE.local.md).
-4. Rilascio e verifica sul sito.
+3. Riallineare `main` a `production` (anticipato l'11/12, così le PR vanno già su `main`): guardare i commit presenti solo su `main`,
+   riallineare, spostare cPanel su `main` e verificare il sito; solo dopo, eliminare `production`.
+4. Quattro branch di sicurezza nel codice (elenco in CLAUDE.local.md).
+5. Rilascio e verifica sul sito.
 
 Poi, in ordine:
-5. Riallineare `main` a `production`, spostare cPanel su `main`, eliminare `production`.
 6. MariaDB in Docker e Mailtrap.
 7. Migrazioni Sequelize.
 8. Pulizia: build vecchie, librerie doppie, `.gitignore`.
