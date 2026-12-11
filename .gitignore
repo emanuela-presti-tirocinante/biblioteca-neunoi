@@ -20,6 +20,9 @@ out/
 *.sqlite-journal
 *.sqlite3
 
+# Local notes for Claude (passwords, local paths)
+CLAUDE.local.md
+
 # OS metadata
 .DS_Store
 Thumbs.db
